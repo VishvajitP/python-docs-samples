@@ -5,3 +5,5 @@
 coverage.xml
 nosetests.xml
 python-docs-samples.json
+config.bat
+node_modules
