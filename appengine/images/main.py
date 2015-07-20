@@ -14,6 +14,7 @@
 
 # [START all]
 
+import lib.session
 import cgi
 import urllib
 
