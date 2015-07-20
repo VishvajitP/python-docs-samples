@@ -14,6 +14,9 @@
 
 # [START all]
 
+import lib.http_session
+import lib.transport
+import lib.session
 import cgi
 import urllib
 
